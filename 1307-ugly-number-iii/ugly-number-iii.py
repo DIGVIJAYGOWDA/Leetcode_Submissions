@@ -6,10 +6,10 @@ class Solution:
         labc=lcm(a,b,c)
 
         def count(x):
-            return (
+            return(
                 x//a+x//b+x//c-x//lab-x//lac-x//lbc+x//labc
             )
-
+        
         l,r=1,2*10**9+1
         while l<r:
             mid=l+(r-l)//2
