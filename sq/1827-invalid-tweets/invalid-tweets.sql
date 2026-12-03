@@ -1,3 +1,1 @@
-SELECT tweet_id
-from Tweets
-where char_length(content)>15;
+SELECT tweet_id from Tweets where char_length(content)>15;
